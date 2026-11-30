@@ -23,14 +23,14 @@ export class Array {
     for (let i = 0; i < this.numeros.length; i++) {
       //const element = this.numeros[i];
       //console.log("Meu andar(indice): ", i, "Meu prédio de número: ", element);
-      console.log("Meu andar(indice): ", i, "Meu prédio de número: ", +this.numeros[i]);
+      console.log("Meu andar(indice): ", i, "Meu prédio de número: ", this.numeros[i]);
     }
     console.log("*****************");
     console.log(this.localstrings[7]);
     
     for (let i= 0; i < this.localstrings.length; i++) {
       const aluno = this.localstrings[i];
-      console.log("O aluno de número: ", i, "é o aluno: ", aluno);
+      console.log("O aluno de número:", i, "é o aluno: ", aluno);
     }
   }// Fim do construtor.
 }// Fim da classe(objeto)Array.
