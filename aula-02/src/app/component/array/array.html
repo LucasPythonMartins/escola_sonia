@@ -1,5 +1,13 @@
 <p>array works!</p>
+<!-- Interpolação {{isto é interpolação}} -->
+<p>Minha interpolação: {{this.numero}}</p><br>
+<!-- Meu array de números -->
+<p>Meu array de números:</p>
+@for (item of this.numeros; track $index) {
+  <!-- Tudo que está dentro ele reproduz a mesma quantidade -->
+  <p>O valor do array de números é: {{item}}</p>
 
+}
 <!-- Percorrendo o array no HTML -->
 <ul>
   @for (item of this.localstrings; track $index) {
@@ -8,3 +16,16 @@
     </li>
   }
 </ul>
+
+<!-- Temos 1 objeto -->
+<p>nosso objeto id {{this.lucas.id}} </p>
+<p>nosso objeto nome {{this.lucas.nome}} </p>
+<p>nosso objeto endereço {{this.lucas.endereco}} </p>
+<p>nosso objeto curso {{this.lucas.curso}} </p>
+<p>nosso objeto aprovação {{this.lucas.aprovacao}} </p>
+<p>nosso objeto ucs {{this.lucas.ucs}} </p>
+<!-- Temos o for para objetos -->
+@for (item of this.lucas.ucs; track $index) {
+  <p>Nosso objeto UC: {{item}} </p>
+}
+
