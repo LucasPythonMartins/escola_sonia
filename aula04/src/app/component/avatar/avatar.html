@@ -1,7 +1,15 @@
 <div class="avatar_container">
     <!-- Primeiro filho -->
-    <img class="local_avatar" src="/img/avatar.png" alt="imagem de avatar">
+    <!-- O property bind [propertBind] é quando vai a informação do .HTML para o .TS em algum lugar. -->
+    <!-- Um if moderno chamado de ternário ?? : "" -->
+    <!-- <img class="local_avatar" [src]="this?.local_image ? this.local_image : '/img/avatar.png' " alt="imagem de avatar"> -->
+
+    <!-- Também é um if moderno operador de dualidade. -->
+    <img class="local_avatar" [src]="local_image || '/img/avatar.png'" alt="imagem de avatar">
+    <!-- <img class="local_avatar" [src]="this?.local_image ?? '/img/avatar.png' " alt="imagem de avatar"> -->
+    
     <!-- Segundo filho -->
+    <!-- A interpolação {{}} é quando vem informação do .TS para .HTML  -->
     <span class="local_name">{{this.nome}}</span>
     <!-- Terceiro filho -->
     <!-- Evento de clique -->

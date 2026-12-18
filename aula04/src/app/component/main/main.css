@@ -1,0 +1,19 @@
+.local_main {
+    width: 100%;
+    min-height: 80vh;
+    background: rgba(98, 221, 221, 0.3);
+    gap: 1rem;
+    display: flex;
+}
+
+@media (max-width: 768px){
+    .local_main {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px){
+    .local_main {
+        padding: 5px;
+    }
+}
