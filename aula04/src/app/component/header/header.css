@@ -1,0 +1,69 @@
+.local_header {
+    width: 100%;
+    min-height: 20vh; /* Só pode ser porcentagem nas tags filhas*/
+    background: linear-gradient(135deg, #6b87e3, #9d6ed6);
+    display: flex; /* Permite gerenciar as tagas filhas | Ativa o container flex.*/
+    align-items: center; /* Alinha as tags filhas no eixo vertical */
+    justify-content: space-evenly;
+}
+
+.local_nav {
+    display: flex;
+    justify-content: space-between; /* Coloca espaço entre as caixas no eixo horizontal */
+    align-items: center; /* Alinha as tags filhas no eixo vertical */
+    width: 95%;
+
+}
+
+.local_links {
+    display: flex;
+
+}
+
+/* a {}Exemplo de como setar o css na tag a */
+
+.local_links a {
+    margin-right: 15px; /*Coloca espaço à direita de cada link */
+    color: aliceblue;
+    text-decoration: none; /* Remove o sublinhado do link */
+
+
+}
+/*Dispara uma função quando o mouse passa sobre o link*/
+.local_links a:hover {
+    color: rgba(62, 68, 74, 0.5);
+}
+
+/* configuração para dispositivos portáteis */
+@media(max-width: 768px) {
+    .local_header {
+        padding: 0 10px;
+    }
+
+    .local_links a{
+        margin-right: 5px;
+        font-size: 0.9rem;
+    }
+}
+
+@media(max-width: 480px) {
+    .local_header {
+        padding: 0 10px; /*Gera espaçamento interior na caixa "0" superior/inferior e "10 é esquerda/direita" */
+    }
+
+    .local_nav {
+        flex-direction: column; /* Altera a direção do container flex para coluna */
+        gap: 10px; 
+    }
+
+    .local_links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .local_links a {
+        margin: 5px 0; /* espaçamento externo "5" é espaço superior e inferior e o "0" é o espaço esquerdo/direito*/
+    }
+
+
+}
