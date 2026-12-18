@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { DateTime } from 'luxon';
 
 @Component({
   imports: [],
@@ -7,10 +8,10 @@ import { Component } from '@angular/core';
   templateUrl: './footer.html',
 })
 export class Footer {
-  local_data!: string;
+  local_data: string;
 
   constructor() {
-    
+    this.local_data = DateTime.now().toFormat('dd/mm/yyyy');
   }
 
 }
